@@ -1,4 +1,4 @@
-// The theme's collections (@max-models/starlight-theme/content), with the extra frontmatter of the
+// The theme's collections (@max-models/maxpages/content), with the extra frontmatter of the
 // publications and projects pages.
 import { defineCollection } from 'astro:content';
 import { z } from 'astro/zod';

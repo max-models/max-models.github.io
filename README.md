@@ -2,11 +2,11 @@
 
 Personal website of Max Lindqvist, built with [Astro](https://astro.build),
 [Starlight](https://starlight.astro.build) and the shared max-models theme
-[starlight-theme](https://github.com/max-models/starlight-theme), served at https://max-models.github.io.
+[maxpages](https://github.com/max-models/maxpages), served at https://max-models.github.io.
 
 `astro.config.mjs` uses the theme's `defineDocs`, with the base path set to `/` (a user site is
 served at the root, not under `/<repo>/`). To update the theme, bump the tag:
-`npm install github:max-models/starlight-theme#vX.Y.Z`.
+`npm install github:max-models/maxpages#vX.Y.Z`.
 
 ## Running locally
 

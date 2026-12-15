@@ -1,7 +1,7 @@
 // @ts-check
-// The shared max-models setup (@max-models/starlight-theme), adapted to a user site: served at the
+// The shared max-models setup (@max-models/maxpages), adapted to a user site: served at the
 // root of max-models.github.io instead of under /<repo>/, from master, without edit links.
-import { defineDocs } from '@max-models/starlight-theme';
+import { defineDocs } from '@max-models/maxpages';
 
 export default defineDocs({
 	repo: 'max-models.github.io',
