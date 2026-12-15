@@ -17,6 +17,7 @@
 	{ "repo": "scope-profiler", "title": "scope-profiler", "description": "Profile code regions, optionally with LIKWID markers" },
 	{ "repo": "scope-profiler-catalog", "title": "Profiling catalogue", "description": "Profiling runs made with scope-profiler" },
 	{ "repo": "slurm-script-generator", "title": "slurm-script-generator", "description": "Generate Slurm job scripts" },
+	{ "repo": "street-sweeper", "title": "Street Sweeper", "description": "Plan runs that cover the streets you have not run yet" },
 	{ "repo": "gallery", "owner": "spokes3d", "title": "Magnetron gallery", "description": "Magnetron and spoke-formation studies" },
 	{ "repo": "starlight-theme", "title": "starlight-theme", "description": "The docs setup these sites share" }
 ]
