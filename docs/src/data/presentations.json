@@ -1,6 +1,20 @@
 [
 	{
 		"type": "Oral",
+		"year": 2026,
+		"title": "Struphy 3.0 Structure-Preserving Hybrid Code - HPC Plasma Modeling with Python",
+		"authors": "S. Possanner, **M. Lindqvist**, B.-K. Na, D. Bell, V. Carlier, F. Holderied",
+		"venue": "Open-Source Software for Fusion Energy (OSSFE 2026), Munich, Germany"
+	},
+	{
+		"type": "Oral",
+		"year": 2026,
+		"title": "Struphy 3.0 Structure-Preserving Hybrid Code - HPC Plasma Modeling with Python",
+		"authors": "S. Possanner, **M. Lindqvist**, B.-K. Na, D. Bell, V. Carlier, F. Holderied",
+		"venue": "SIAM Conference on Parallel Processing for Scientific Computing (PP26), Berlin, Germany"
+	},
+	{
+		"type": "Oral",
 		"year": 2025,
 		"title": "Struphy - A Python Framework for HPC Plasma Simulations",
 		"authors": "**M. Lindqvist**, S. Possanner",
