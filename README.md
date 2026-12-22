@@ -29,6 +29,9 @@ All pages are Markdown/MDX files in `src/content/docs/`; the path of a file is i
 | `publications/` | One page per publication, listed on `/publications/`       |
 | `projects/`     | One page per project, shown as cards on `/projects/`       |
 
+The talks and posters on `/publications/` have no pages of their own; they are listed, newest first,
+in `src/data/presentations.json`.
+
 The extra frontmatter fields are defined in `src/content.config.ts`:
 
 ```yaml

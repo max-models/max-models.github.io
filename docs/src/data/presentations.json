@@ -1,0 +1,114 @@
+[
+	{
+		"type": "Oral",
+		"year": 2025,
+		"title": "Struphy - A Python Framework for HPC Plasma Simulations",
+		"authors": "**M. Lindqvist**, S. Possanner",
+		"venue": "Platform for Advanced Scientific Computing (PASC 2025), Brugg, Switzerland"
+	},
+	{
+		"type": "Oral",
+		"year": 2025,
+		"title": "Struphy - Solving plasma physics PDEs within the Python ecosystem",
+		"authors": "D. Bell, V. Carlier, T. Cheng, Y. Güclü, F. Holderied, E. Lehman, Yingzhe Li, **M. Lindqvist**, N. Marin, B.-K. Na, S. Possanner, A. Raissi, E. Sonnendrücker",
+		"venue": "Open-Source Software for Fusion Energy (OSSFE 2025), online"
+	},
+	{
+		"type": "Oral",
+		"year": 2024,
+		"title": "Simulation de l’extraction des ions d’un plasma avec le code PIC ONIX",
+		"authors": "T. Minea, A. Revel, **M. Lindqvist**, S. Mochalskyy, D. Wünderlich, U. Fantz",
+		"venue": "Groupement de recherche - Sciences of Particle Accelerators (GdR SCIPAC)"
+	},
+	{
+		"type": "Poster",
+		"year": 2023,
+		"title": "Beam optics of RF ion sources in view of ITER’s NBI systems",
+		"authors": "N. den Harder, M. Barnes, B. Heinemann, **M. Lindqvist**, R. Nocentini, G. Orozco, C. Wimmer, D. Wünderlich, U. Fantz, P. Veltri",
+		"venue": "29th IAEA Fusion Energy Conference (FEC 2023), London, United Kingdom"
+	},
+	{
+		"type": "Oral",
+		"year": 2023,
+		"title": "3D Monte-Carlo PIC modeling of particle extraction from negative ion sources",
+		"authors": "**M. Lindqvist**, D. Wünderlich, S. Mochalskyy, A. Revel, T. Minea, U. Fantz",
+		"venue": "86th Annual Conference of the DPG and DPG Spring Meeting, Dresden, Germany"
+	},
+	{
+		"type": "Poster",
+		"year": 2022,
+		"title": "Computationally studying H⁻ extraction and beamlet formation: The impact of the plasma model",
+		"authors": "N. den Harder, **M. Lindqvist**, A. Mimo, T. Minea, S. Mochalskyy, R. Nocentini, A. Revel, D. Wünderlich, U. Fantz",
+		"venue": "8th International Symposium on Negative Ions, Beams and Sources (NIBS 2022), Padova, Italy"
+	},
+	{
+		"type": "Poster",
+		"year": 2022,
+		"title": "H⁻ beam formation simulation in negative ion source for CERN's Linac4 accelerator",
+		"authors": "A. Vnuchenko, A. Revel, D. Wünderlich, J. Lettry, **M. Lindqvist**, T. Minea, S. Mochalskyy, U. Fantz",
+		"venue": "8th International Symposium on Negative Ions, Beams and Sources (NIBS 2022), Padova, Italy"
+	},
+	{
+		"type": "Poster",
+		"year": 2022,
+		"title": "Effect of different particle injection methods in the 3D PIC code ONIX for the simulation of plasma grid biasing",
+		"authors": "**M. Lindqvist**, D. Wünderlich, A. Mimo, S. Mochalskyy, A. Revel, T. Minea, U. Fantz",
+		"venue": "XXV Europhysics Conference on the Atomic and Molecular Physics of Ionized Gases (ESCAMPIG 2022), Paris, France"
+	},
+	{
+		"type": "Oral",
+		"year": 2022,
+		"title": "Electronegative hydrogen plasmas: production, diagnostics and application",
+		"authors": "U. Fantz, D. Wünderlich, C. Wimmer, S. Briefi, R. Friedl, A. Heiler, J. Berner, **M. Lindqvist**, F. Merk, A. Mimo, D. Yordanov",
+		"venue": "XXV Europhysics Conference on the Atomic and Molecular Physics of Ionized Gases (ESCAMPIG 2022), Paris, France"
+	},
+	{
+		"type": "Oral",
+		"year": 2022,
+		"title": "3D Monte Carlo PIC modeling of particle extraction from negative ion sources",
+		"authors": "**M. Lindqvist**, T. Minea, U. Fantz",
+		"venue": "École Doctorale Ondes et Matière (EDOM) scientific days (best presentation award)"
+	},
+	{
+		"type": "Poster",
+		"year": 2022,
+		"title": "Coupling of 3D-PIC and ion optics simulations for studies of H⁻ beam formation and co-extraction of electrons",
+		"authors": "**M. Lindqvist**, N. den Harder, A. Revel, D. Wünderlich, A. Mimo, S. Mochalskyy, T. Minea, U. Fantz",
+		"venue": "85th Annual Conference of the DPG and DPG Spring Meeting, online"
+	},
+	{
+		"type": "Oral",
+		"year": 2021,
+		"title": "Ion source developments at IPP: On the road towards achieving the ITER-NBI targets and preparing concepts for DEMO",
+		"authors": "U. Fantz, S. Briefi, M. Fröschle, N. den Harder, A. Heiler, B. Heinemann, C. Hopf, A. Hurlbatt, **M. Lindqvist**, F. Merk, A. Mimo, R. Nocentini, G. Orozco, G. Starnella, C. Wimmer, D. Wünderlich, D. Yordanov, D. Zielke",
+		"venue": "19th International Conference on Ion Sources (ICIS 2021), online"
+	},
+	{
+		"type": "Oral",
+		"year": 2021,
+		"title": "Beam Formation Studies on the CERN IS03b H⁻ Source",
+		"authors": "J. Lettry, A. Vnuchenko, S. Bertolo, C. Mastrostefano, M. O'Neil, F. di Lorenzo, Y. Coutron, D. Steyeart, B. Riffaud, J. Thiboud, R. Guida, K. Kapusniak, C. Charvet, B. Teissandier, P. Moyret, F. Roncarolo, S. Bart Pedersen, M. Duraffourg, C. Vuitton, U. Fantz, S. Mochalskyy, D. Wünderlich, **M. Lindqvist**, N. den Harder, A. Mimo, S. Briefi, A. Hurlbatt, T. Kalvas, T. Minea, A. Revel",
+		"venue": "19th International Conference on Ion Sources (ICIS 2021), online"
+	},
+	{
+		"type": "Poster",
+		"year": 2021,
+		"title": "3D Monte-Carlo PIC modeling of plasma grid biasing and the co-extraction of electrons in negative ion sources",
+		"authors": "**M. Lindqvist**, D. Wünderlich, A. Mimo, S. Mochalskyy, A. Revel, T. Minea, U. Fantz",
+		"venue": "84th Annual Conference of the DPG and DPG Spring Meeting, online"
+	},
+	{
+		"type": "Oral",
+		"year": 2018,
+		"title": "Effects of the extraction voltage on the H⁻ beam optics for H⁻ ion sources",
+		"authors": "**M. Lindqvist**, S. Nishioka, K. Miyamoto, K. Hoshino, J. Lettry, A. Hatayama",
+		"venue": "6th International Symposium on Negative Ions, Beams and Sources (NIBS 2018), Novosibirsk, Russia"
+	},
+	{
+		"type": "Poster",
+		"year": 2018,
+		"title": "Effects of the extraction voltage on the H⁻ beam optics for H⁻ ion sources",
+		"authors": "**M. Lindqvist**, S. Nishioka, K. Miyamoto, K. Hoshino, J. Lettry, A. Hatayama",
+		"venue": "12th Joint Conference on Fusion Energy, Shiga, Japan"
+	}
+]
