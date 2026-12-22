@@ -1,5 +1,6 @@
 ---
-// All publications, newest first, grouped by category.
+// All publications, newest first, grouped by category, then the presentations in the order of their file.
+import presentations from '../data/presentations.json';
 import { byDate, citationHtml, getSection, href } from '../lib/entries';
 
 const categories = [
@@ -41,6 +42,21 @@ const groups = categories
 		</>
 	))
 }
+
+<h2 id="presentations">Presentations</h2>
+<ul class="publications">
+	{
+		presentations.map((p) => (
+			<li>
+				<span class="title">{p.title}</span>
+				<span class="citation" set:html={citationHtml(p.authors)} />
+				<span class="venue">
+					{p.type} · {p.venue} · {p.year}
+				</span>
+			</li>
+		))
+	}
+</ul>
 
 <style>
 	.publications {
