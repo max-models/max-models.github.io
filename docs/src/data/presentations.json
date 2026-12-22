@@ -1,5 +1,12 @@
 [
 	{
+		"type": "Oral",
+		"year": 2026,
+		"title": "Profiling MHD-kinetic hybrid runs in Struphy",
+		"authors": "S. Possanner, **M. Lindqvist**",
+		"venue": "Ringberg Theory Meeting"
+	},
+	{
 		"type": "Poster",
 		"year": 2026,
 		"title": "DYT: Design Your Tokamak",
