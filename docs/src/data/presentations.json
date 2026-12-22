@@ -1,6 +1,41 @@
 [
 	{
 		"type": "Oral",
+		"year": 2026,
+		"title": "Profiling MHD-kinetic hybrid runs in Struphy",
+		"authors": "S. Possanner, **M. Lindqvist**",
+		"venue": "Ringberg Theory Meeting"
+	},
+	{
+		"type": "Poster",
+		"year": 2026,
+		"title": "DYT: Design Your Tokamak",
+		"authors": "T. Luda di Cortemiglia et al. (with **M. Lindqvist**)",
+		"venue": "34th Symposium on Fusion Technology (SOFT 2026), Aix-en-Provence, France"
+	},
+	{
+		"type": "Poster",
+		"year": 2026,
+		"title": "Numerical simulations investigating the isotope effect in the plasma sheath of negative ion sources for fusion NBI",
+		"authors": "G. Kirk et al. (with **M. Lindqvist**)",
+		"venue": "52nd EPS Conference on Plasma Physics (EPS 2026), Edinburgh, United Kingdom"
+	},
+	{
+		"type": "Oral",
+		"year": 2026,
+		"title": "Struphy 3.0 Structure-Preserving Hybrid Code - HPC Plasma Modeling with Python",
+		"authors": "S. Possanner, **M. Lindqvist**, B.-K. Na, D. Bell, V. Carlier, F. Holderied",
+		"venue": "Open-Source Software for Fusion Energy (OSSFE 2026), Munich, Germany"
+	},
+	{
+		"type": "Oral",
+		"year": 2026,
+		"title": "Struphy 3.0 Structure-Preserving Hybrid Code - HPC Plasma Modeling with Python",
+		"authors": "S. Possanner, **M. Lindqvist**, B.-K. Na, D. Bell, V. Carlier, F. Holderied",
+		"venue": "SIAM Conference on Parallel Processing for Scientific Computing (PP26), Berlin, Germany"
+	},
+	{
+		"type": "Oral",
 		"year": 2025,
 		"title": "Struphy - A Python Framework for HPC Plasma Simulations",
 		"authors": "**M. Lindqvist**, S. Possanner",
