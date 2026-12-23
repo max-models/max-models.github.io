@@ -31,10 +31,10 @@ Install from GitHub with
 pip install git+https://github.com/max-models/simgeometry
 ```
 
-Geometry primitives for numerical simulations: bounded domains, structured grids, MPI domain decomposition, multipatch geometry, and 1D, 2D and 3D shapes. Box, ball and polygon containment have NumPy, Pyccel, CUDA and Metal implementations.
+Geometry primitives for numerical simulations: bounded domains, multipatch geometry, and 1D, 2D and 3D shapes. The structured grids and their MPI domain decomposition are in mpiarray. Box, ball and polygon containment have NumPy, Pyccel, CUDA and Metal implementations.
 
 ```python
-from simgeometry.grid import Grid
+from mpiarray.grid import Grid
 from simgeometry.objects import Circle
 
 boundary = Circle(midpoint=(0.5, 0.5), radius=0.25)
