@@ -8,13 +8,13 @@
    "page": "/projects/cunumpy/",
    "github": "https://github.com/max-models/cunumpy",
    "languages": {
-    "Python": 29779,
+    "Python": 36421,
     "CUDA": 978,
     "JavaScript": 67,
     "Shell": 7
    },
-   "lines": 30831,
-   "libraryLines": 17771
+   "lines": 37473,
+   "libraryLines": 21533
   },
   {
    "id": "maybempi",
@@ -24,11 +24,11 @@
    "page": "/projects/maybempi/",
    "github": "https://github.com/max-models/maybempi",
    "languages": {
-    "Python": 3625,
+    "Python": 3753,
     "Jupyter": 28
    },
-   "lines": 3653,
-   "libraryLines": 3625
+   "lines": 3781,
+   "libraryLines": 3753
   },
   {
    "id": "scope-profiler",
@@ -38,16 +38,16 @@
    "page": "/projects/scope-profiler/",
    "github": "https://github.com/max-models/scope-profiler",
    "languages": {
-    "Python": 66222,
-    "JavaScript": 7683,
-    "Jupyter": 2532,
-    "C": 2240,
-    "Fortran": 783,
-    "Astro": 638,
-    "TypeScript": 500
+    "Python": 76582,
+    "JavaScript": 7740,
+    "C": 4773,
+    "Jupyter": 2652,
+    "Fortran": 1216,
+    "Astro": 715,
+    "TypeScript": 502
    },
-   "lines": 80598,
-   "libraryLines": 69526
+   "lines": 94180,
+   "libraryLines": 82938
   },
   {
    "id": "methodcard",
@@ -57,12 +57,12 @@
    "page": null,
    "github": "https://github.com/max-models/methodcard",
    "languages": {
-    "Python": 1601,
+    "Python": 2101,
     "Shell": 66,
-    "Jupyter": 48
+    "Jupyter": 61
    },
-   "lines": 1715,
-   "libraryLines": 1454
+   "lines": 2228,
+   "libraryLines": 1954
   },
   {
    "id": "mpiarray",
@@ -72,11 +72,11 @@
    "page": "/projects/mpiarray/",
    "github": "https://github.com/max-models/mpiarray",
    "languages": {
-    "Python": 9943,
-    "Jupyter": 1682
+    "Python": 14532,
+    "Jupyter": 1784
    },
-   "lines": 11625,
-   "libraryLines": 9943
+   "lines": 16316,
+   "libraryLines": 14532
   },
   {
    "id": "mpiparticles",
@@ -86,27 +86,12 @@
    "page": "/projects/mpiparticles/",
    "github": "https://github.com/max-models/mpiparticles",
    "languages": {
-    "Python": 4018,
-    "Jupyter": 227,
-    "CUDA": 207
+    "Python": 15108,
+    "Jupyter": 559,
+    "CUDA": 481
    },
-   "lines": 4452,
-   "libraryLines": 4196
-  },
-  {
-   "id": "mpifield",
-   "module": "mpifield",
-   "pypi": "mpifield",
-   "description": "Distributed fields and particle gather/scatter",
-   "page": null,
-   "github": "https://github.com/max-models/mpifield",
-   "languages": {
-    "Python": 10924,
-    "CUDA": 954,
-    "Jupyter": 200
-   },
-   "lines": 12078,
-   "libraryLines": 11060
+   "lines": 16148,
+   "libraryLines": 15560
   },
   {
    "id": "simgeometry",
@@ -116,28 +101,30 @@
    "page": "/projects/simgeometry/",
    "github": "https://github.com/max-models/simgeometry",
    "languages": {
-    "Python": 19046,
-    "Jupyter": 1421,
-    "CUDA": 199,
+    "Python": 19240,
+    "Jupyter": 2016,
+    "CUDA": 509,
     "Shell": 64
    },
-   "lines": 20730,
-   "libraryLines": 19152
+   "lines": 21829,
+   "libraryLines": 19487
   },
   {
    "id": "patchwork",
    "module": "patchwork",
    "pypi": "patchwork-amr",
-   "description": "Block-structured adaptive meshes",
+   "description": "Fields, adaptive meshes and solvers",
    "page": "/projects/patchwork/",
    "github": "https://github.com/max-models/patchwork",
    "languages": {
-    "Python": 18738,
-    "Jupyter": 728,
-    "Shell": 64
+    "Python": 92831,
+    "CUDA": 4714,
+    "Jupyter": 2439,
+    "C": 1414,
+    "Shell": 71
    },
-   "lines": 19530,
-   "libraryLines": 18254
+   "lines": 101469,
+   "libraryLines": 95398
   },
   {
    "id": "tree-d-3d",
@@ -147,13 +134,14 @@
    "page": "/projects/tree-d-3d/",
    "github": "https://github.com/max-models/tree-d-3d",
    "languages": {
-    "Python": 27181,
-    "CUDA": 831,
-    "Jupyter": 409,
+    "Python": 35122,
+    "CUDA": 1894,
+    "C": 1733,
+    "Jupyter": 472,
     "Shell": 21
    },
-   "lines": 28442,
-   "libraryLines": 16372
+   "lines": 39242,
+   "libraryLines": 26729
   },
   {
    "id": "plasmacoll",
@@ -163,11 +151,12 @@
    "page": "/projects/plasmacoll/",
    "github": "https://github.com/max-models/plasmacoll",
    "languages": {
-    "Python": 15407,
-    "Jupyter": 927
+    "Python": 32181,
+    "Jupyter": 2355,
+    "CUDA": 810
    },
-   "lines": 16334,
-   "libraryLines": 15407
+   "lines": 35346,
+   "libraryLines": 32841
   },
   {
    "id": "opencr",
@@ -177,25 +166,27 @@
    "page": null,
    "github": "https://github.com/max-models/opencr",
    "languages": {
-    "Python": 11801,
-    "Jupyter": 552
+    "Python": 12525,
+    "Jupyter": 717
    },
-   "lines": 12353,
-   "libraryLines": 11433
+   "lines": 13242,
+   "libraryLines": 12157
   },
   {
    "id": "carafe",
-   "module": "carafe",
-   "pypi": "plasma-carafe",
+   "module": "fluidplasma",
+   "pypi": "fluidplasma",
    "description": "Global and fluid plasma models",
    "page": "/projects/carafe/",
    "github": "https://github.com/max-models/carafe",
    "languages": {
-    "Python": 29969,
-    "Jupyter": 565
+    "Python": 35916,
+    "Jupyter": 1186,
+    "CUDA": 620,
+    "Shell": 16
    },
-   "lines": 30534,
-   "libraryLines": 26445
+   "lines": 37738,
+   "libraryLines": 32779
   },
   {
    "id": "beamtracer",
@@ -205,12 +196,12 @@
    "page": "/projects/beamtracer/",
    "github": "https://github.com/max-models/beamtracer",
    "languages": {
-    "Python": 20978,
-    "Jupyter": 1296,
-    "CUDA": 733
+    "Python": 30115,
+    "Jupyter": 3358,
+    "CUDA": 1018
    },
-   "lines": 23007,
-   "libraryLines": 19355
+   "lines": 34491,
+   "libraryLines": 28204
   },
   {
    "id": "freeofcharge",
@@ -220,13 +211,14 @@
    "page": null,
    "github": "https://github.com/max-models/freeofcharge",
    "languages": {
-    "Python": 23337,
-    "Jupyter": 3503,
+    "Python": 26631,
+    "Jupyter": 3756,
     "CUDA": 82,
-    "Shell": 64
+    "Shell": 64,
+    "C": 24
    },
-   "lines": 26986,
-   "libraryLines": 22745
+   "lines": 30557,
+   "libraryLines": 25575
   },
   {
    "id": "mhd-sandbox",
@@ -251,10 +243,10 @@
    "page": "/projects/plasma-plots/",
    "github": "https://github.com/max-models/plasma-plots",
    "languages": {
-    "Python": 64259
+    "Python": 76681
    },
-   "lines": 64259,
-   "libraryLines": 43649
+   "lines": 76681,
+   "libraryLines": 52093
   },
   {
    "id": "plasma-posters",
@@ -278,11 +270,11 @@
    "page": "/projects/maxplotlib/",
    "github": "https://github.com/max-models/maxplotlib",
    "languages": {
-    "Python": 16324,
-    "Jupyter": 2082
+    "Python": 22580,
+    "Jupyter": 2112
    },
-   "lines": 18406,
-   "libraryLines": 15650
+   "lines": 24692,
+   "libraryLines": 21906
   },
   {
    "id": "tikzfigure",
@@ -292,12 +284,12 @@
    "page": "/projects/tikzfigure/",
    "github": "https://github.com/max-models/tikzfigure",
    "languages": {
-    "Python": 24219,
-    "Jupyter": 5945,
-    "TeX": 741
+    "Python": 30362,
+    "Jupyter": 6001,
+    "TeX": 704
    },
-   "lines": 30905,
-   "libraryLines": 23674
+   "lines": 37067,
+   "libraryLines": 29780
   },
   {
    "id": "slurm-script-generator",
@@ -307,12 +299,12 @@
    "page": "/projects/slurm-script-generator/",
    "github": "https://github.com/max-models/slurm-script-generator",
    "languages": {
-    "Python": 7862,
-    "Jupyter": 954,
+    "Python": 9477,
+    "Jupyter": 1260,
     "Shell": 7
    },
-   "lines": 8823,
-   "libraryLines": 5684
+   "lines": 10744,
+   "libraryLines": 6618
   },
   {
    "id": "strava-collections",
@@ -322,14 +314,14 @@
    "page": "/projects/strava-collections/",
    "github": "https://github.com/max-models/strava-collections",
    "languages": {
-    "Python": 3879,
-    "Astro": 2512,
+    "Python": 3887,
+    "Astro": 2438,
     "TypeScript": 2149,
     "Jupyter": 49,
-    "JavaScript": 38
+    "JavaScript": 43
    },
-   "lines": 8627,
-   "libraryLines": 7749
+   "lines": 8566,
+   "libraryLines": 7686
   }
  ],
  "edges": [
@@ -365,6 +357,11 @@
   },
   {
    "source": "mpiarray",
+   "target": "methodcard",
+   "kind": "required"
+  },
+  {
+   "source": "mpiarray",
    "target": "plasma-plots",
    "kind": "dev"
   },
@@ -385,8 +382,18 @@
   },
   {
    "source": "mpiparticles",
+   "target": "methodcard",
+   "kind": "required"
+  },
+  {
+   "source": "mpiparticles",
    "target": "mpiarray",
    "kind": "required"
+  },
+  {
+   "source": "mpiparticles",
+   "target": "plasma-plots",
+   "kind": "dev"
   },
   {
    "source": "mpiparticles",
@@ -394,37 +401,7 @@
    "kind": "required"
   },
   {
-   "source": "mpifield",
-   "target": "cunumpy",
-   "kind": "required"
-  },
-  {
-   "source": "mpifield",
-   "target": "maybempi",
-   "kind": "required"
-  },
-  {
-   "source": "mpifield",
-   "target": "methodcard",
-   "kind": "required"
-  },
-  {
-   "source": "mpifield",
-   "target": "mpiarray",
-   "kind": "required"
-  },
-  {
-   "source": "mpifield",
-   "target": "plasma-plots",
-   "kind": "optional"
-  },
-  {
-   "source": "mpifield",
-   "target": "scope-profiler",
-   "kind": "required"
-  },
-  {
-   "source": "mpifield",
+   "source": "mpiparticles",
    "target": "simgeometry",
    "kind": "required"
   },
@@ -435,11 +412,6 @@
   },
   {
    "source": "simgeometry",
-   "target": "maybempi",
-   "kind": "required"
-  },
-  {
-   "source": "simgeometry",
    "target": "methodcard",
    "kind": "required"
   },
@@ -451,7 +423,7 @@
   {
    "source": "simgeometry",
    "target": "plasma-plots",
-   "kind": "optional"
+   "kind": "dev"
   },
   {
    "source": "simgeometry",
@@ -465,6 +437,11 @@
   },
   {
    "source": "patchwork",
+   "target": "carafe",
+   "kind": "dev"
+  },
+  {
+   "source": "patchwork",
    "target": "maybempi",
    "kind": "required"
   },
@@ -480,13 +457,23 @@
   },
   {
    "source": "patchwork",
-   "target": "mpifield",
-   "kind": "required"
+   "target": "mpiparticles",
+   "kind": "dev"
+  },
+  {
+   "source": "patchwork",
+   "target": "plasma-plots",
+   "kind": "optional"
   },
   {
    "source": "patchwork",
    "target": "scope-profiler",
    "kind": "required"
+  },
+  {
+   "source": "patchwork",
+   "target": "simgeometry",
+   "kind": "optional"
   },
   {
    "source": "tree-d-3d",
@@ -570,12 +557,22 @@
   },
   {
    "source": "carafe",
+   "target": "cunumpy",
+   "kind": "required"
+  },
+  {
+   "source": "carafe",
+   "target": "maybempi",
+   "kind": "optional"
+  },
+  {
+   "source": "carafe",
    "target": "methodcard",
    "kind": "required"
   },
   {
    "source": "carafe",
-   "target": "opencr",
+   "target": "mpiarray",
    "kind": "optional"
   },
   {
@@ -616,11 +613,6 @@
   {
    "source": "beamtracer",
    "target": "methodcard",
-   "kind": "required"
-  },
-  {
-   "source": "beamtracer",
-   "target": "mpifield",
    "kind": "required"
   },
   {
@@ -654,8 +646,8 @@
    "kind": "required"
   },
   {
-   "source": "beamtracer",
-   "target": "carafe",
+   "source": "freeofcharge",
+   "target": "beamtracer",
    "kind": "optional"
   },
   {
@@ -671,6 +663,11 @@
   {
    "source": "freeofcharge",
    "target": "methodcard",
+   "kind": "required"
+  },
+  {
+   "source": "freeofcharge",
+   "target": "mpiarray",
    "kind": "required"
   },
   {
@@ -704,14 +701,19 @@
    "kind": "optional"
   },
   {
-   "source": "freeofcharge",
-   "target": "carafe",
+   "source": "plasma-plots",
+   "target": "maxplotlib",
    "kind": "optional"
   },
   {
    "source": "plasma-plots",
-   "target": "maxplotlib",
-   "kind": "optional"
+   "target": "methodcard",
+   "kind": "required"
+  },
+  {
+   "source": "plasma-plots",
+   "target": "mpiarray",
+   "kind": "dev"
   },
   {
    "source": "plasma-plots",
