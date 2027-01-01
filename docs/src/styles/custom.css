@@ -11,3 +11,15 @@
 .card-grid > :last-child:nth-child(odd) {
 	grid-column: 1 / -1;
 }
+
+/* A figure as wide as the page's column, not as its text. */
+.wide-figure,
+.wide-figure > img {
+	display: block;
+	width: 100%;
+	max-width: none;
+}
+
+.wide-figure {
+	margin-block: 1.5rem;
+}
